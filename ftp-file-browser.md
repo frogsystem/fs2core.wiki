@@ -20,8 +20,8 @@ Mit folgendem SQL-Code die Tabelle anlegen: (auf das Präfix achten!)
 **in allen Versionen:**
 
 Anschließend den Datensatz eintragen:
-    INSERT INTO `fs2_ftp` (`ftp_id`, `ftp_title`, `ftp_type`, `ftp_url`, `ftp_user`, `ftp_pw`, `ftp_ssl`, `ftp_http_url`) VALUES
-    (1, 'DL-Server', 'dl', '*Server-Adresse*', '*Benutzername*', '*Passwort*', *SSL*, '*URL-Präfix*');
+        INSERT INTO `fs2_ftp` (`ftp_id`, `ftp_title`, `ftp_type`, `ftp_url`, `ftp_user`, `ftp_pw`, `ftp_ssl`, `ftp_http_url`) VALUES
+        (1, 'DL-Server', 'dl', '*Server-Adresse*', '*Benutzername*', '*Passwort*', *SSL*, '*URL-Präfix*');
 
 Erklärung:
   * **Server-Adresse**: Adresse des FTP-Servers (ohne Protokoll), z.B: ftp.example.com
