@@ -7,14 +7,14 @@ Zurzeit sind für das Frogsystem 2 folgende Namensräume reserviert:
 ***
 
 **Funktionen**
-  * [[applets|Applets]]: $APP(*.php)
-  * [[globalvars|Globale Variablen]]: $VAR(*)
-  * [[nav-templates|Navigations-Templates]]: $NAV(*.nav)
-  * [[date-function|Datums-Funktion]]: $DATE(*)
-  * [[url-function|URL-Funktion (URLs erzeugen)]]: $URL(*)
+  * [[applets|applets]]: $APP(*.php)
+  * [[Globale Variablen|globalvars]]: $VAR(*)
+  * [[Navigations-Templates|nav-templates]]: $NAV(*.nav)
+  * [[Datums-Funktion|date-function]]: $DATE(*)
+  * [[URL-Funktion (URLs erzeugen)|url-function]]: $URL(*)
 
 ***
 
 **Ersetzungen**
-  * [[snippets|Schnipsel]]: [%*%]
-  * [[template-tags|Template-Definitionen]]: {..*..}
+  * [[Schnipsel|snippets|]]: [%*%]
+  * [[Template-Definitionen|template-tags]]: {..*..}
