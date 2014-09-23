@@ -1,4 +1,3 @@
-#Applets#
 Das Frogsystem 2 bietet Ihnen mit den Applets eine einfache Möglichkeit kleinere PHP-Scripte in Ihre Seite zu integrieren. Es kann sich dabei um Scripte mit oder ohne eigener Ausgabe handeln.
 
 ***
