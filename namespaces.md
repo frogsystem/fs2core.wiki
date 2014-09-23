@@ -16,5 +16,5 @@ Zurzeit sind für das Frogsystem 2 folgende Namensräume reserviert:
 ***
 
 **Ersetzungen**
-  * [[Schnipsel|snippets|]]: [%*%]
+  * [[Schnipsel|snippets]]: [%*%]
   * [[Template-Definitionen|template-tags]]: {..*..}
