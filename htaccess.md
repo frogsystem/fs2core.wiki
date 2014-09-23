@@ -1,4 +1,3 @@
-## .htaccess-Beispiele 
 Wer das Frogsystem 2 auf einem Apache-Webserver betreibt kann mit den folgenden Einträgen in der .htaccess-Datei noch mehr aus seinem Frogsystem 2 herausholen.
 
 ### Code 
