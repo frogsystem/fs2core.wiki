@@ -2,6 +2,10 @@
 
 Nach knapp einem Jahr Entwicklungszeit, steht ab sofort die inzwischen dritte Veröffentlichung des Frogsystem 2 hier zum Download bereit.
 
+## Download
+* a
+* b
+
 ### Voraussetzungen:
 * PHP 4.3.0
 * PHP FTP-Extension (nur für den Wizard)
