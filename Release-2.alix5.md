@@ -4,7 +4,6 @@ Viel Zeit ist inzwischen seit dem letzten Release ins Land gegangen... Deswegen 
 * Installationspaket [958 KB]
 * Updatepaket [839 KB]
 
-
 ### Installation
 Bitte die Installations- bzw. Updatehinweise beachten und den Anweisungen im Wizard folgen.
 
