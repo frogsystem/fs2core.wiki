@@ -2,9 +2,9 @@ Drei Monate sind seit Alix3 vergangen und schon kommt Alix4 zu euch! Der Schwerp
 Viel Spaß damit!
 
 ## Download
-* Installationspaket (vom 01.01.09)
-* Updatepaket (vom 01.01.09)
-* Bug-Fix-Paket (zur Aktualisierung der vorherigen Version)
+* Installationspaket (vom 01.01.09) [605 KB]
+* Updatepaket (vom 01.01.09) [436 KB]
+* Bug-Fix-Paket (für die vorherige, fehlerhafte Veröffentlichung) [29 KB]
 
 ### Installation
 Die Änderungen des Bug-Fix-Paket sind in den hier verfügbaren Installations- und Updatepaketen enthalten.
