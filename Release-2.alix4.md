@@ -1,0 +1,56 @@
+Drei Monate sind seit Alix3 vergangen und schon kommt Alix4 zu euch! Der Schwerpunkt lag v.a. auf einer verbesserten User/Rechte-Verwaltung und dem neuen Video-Player-Feature.
+Viel Spaß damit!
+
+## Download
+* a
+* b
+* c
+
+### Installation
+Bitte unbedingt die Installations- bzw. Updatehinweise beachten, und gefälligst auch im Wizard alle Texte durchlesen! ;)
+
+### Voraussetzungen
+* PHP 4.3.0
+* MySQL Datenbank ab Version 3
+
+### Lizenz
+Beide Versionen des Frogsystem 2.alix4 werden unter der Creative Commons Lizenz "Namensnennung-Weitergabe unter gleichen Bedingungen 3.0 Deutschland" veröffentlicht.
+* Zusammenfassung der Lizenzbedingung in allgemein verständlicher Sprache: http://creativecommons.org/licenses/by-sa/3.0/de/
+* vollständiger Lizenztext: url=http://creativecommons.org/licenses/by-sa/2.0/de/legalcode
+Die vollständigen Lizenzinformationen des Frogsystem2.alix4 sind in den einzelnen Paketen enthalten.
+
+## Changelog
+**Features**
+* **Der Support des Community Map Features wurde mit dieser Version eingestellt.**
+* Modular aufgebautes Admin-CP (interessant für AddOns, die jetzt leichter integriert werden können)
+* Menü-Startseiten, die einen schnellen Überblick über die einzelnen Navigations-Menüs geben
+* Erweiterte Kontaktinformationen im User-Profil (Messenger, Homepage), noch nicht vollständig implementiert
+* Aufteilung der bisherigen Administratoren in einen Super-Administrator, Administratoren (mit allen Rechten) und normalen Mitarbeitern
+* Mitarbeiter-Gruppen, inkl. Rechtevergabe, Hervorhebungen und Gruppensymbolen
+* Verbesserung der Benutzer-Seiten im Admin-CP, unter Einbeziehung der neuen Features
+* Flash-Videoplayer zur Wiedergabe eigener Videos
+* Video Datenbank mit Einbindung eigener Videos, vereinfachter Einbindung von YouTube- und MyVideo-Videos, und HTML-Einbindung anderer externer Videos
+* Bei den Templates werden jetzt standardmäßig die Templates das aktiven Designs zur Bearbeitung geladen
+* News können jetzt unveröffentlicht gespeichert werden
+* Das Kommentarsystem kann nun für einzelne News deaktiviert werden
+* Kommentare können ab sofort auch für einen bestimmten Benutzer-Status freigeschaltet werden
+* Bei der Ansicht der News/Artikel in der Bearbeiten-Liste kann jetzt zwischen drei Darstellungsarten gewählt werden
+* Die Zahl der pro Seite dargestellten News/Artikel in der Bearbeiten-Liste kann jetzt frei festgelegt werden
+* Im Newsarchiv können die News eines Monats oder zu einem Stichwort ab sofort auch über GET-Variablen aufgerufen werden (ermöglicht z.B. das Aufrufen der Suche von anderen Seiten aus)
+* Headlines können jetzt auf eine maximale Zeichenzahl beschränkt werden
+* Einige Konfigurationsmöglichkeiten wurden sinnvoller auf die verschiedenen Konfigurationsseiten verteilt
+* Anführungszeichen im Seitentitel und in den Meta-Daten der Seite werden ab sofort korrekt dargestellt
+* Besucher werden jetzt noch konsequenter tageweise gezählt, d.h. ab 0 Uhr wird ein Besucher auch wieder als "neu" betrachtet
+* E-Mails können nun auch im HTML-Format versendet werden
+* Die 404 & 403 Fehlerseiten liefern jetzt auch einen entsprechenden HTML-Header
+
+**Sicherheit-Updates**
+* Einige wenige unsichere Datenbank-Abfragen wurden korrigiert
+
+**Bug-Foxes**
+* Ein Fehler in der Mitgliederliste wurde behoben, der bei der Sortierung nach Artikeln auftrat
+* Die Sortier- und Filterfunktion der Bearbeiten-Liste von News/Artikeln funktioniert nun korrekt
+* E-Mails bei der Registrierung oder einer Passwortänderung über das Admin-CP werden nun auch tatsächlich gesendet
+
+### Notwendige Template-Anpassungen
+Bei einem Update auf Alix4 müssen keine Templates angepasst werden!
