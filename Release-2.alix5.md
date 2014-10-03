@@ -44,6 +44,7 @@ Die vollständigen Lizenzinformationen des Frogsystem2.alix4 sind in den einzeln
 * Erweiterung der Rechte-Verwaltung um Sub-Rechte
 * Seitensuche für News, Artikel und Downloads mit einem Suchindex
 * Mehr Standard-Größen im Wallpaper-System als Schnellauswahl
+
 **Bug Foxes**
 * Download-Kategorien mit gleichem Namen können jetzt direkt angelegt werden (ohne Umweg über nachträgliches Umbenennen)
 * Im Auswahl-Filter der Downloads werden die Kategorien jetzt wie ebenfalls in der Sub-Kategorie-Struktur angezeigt
