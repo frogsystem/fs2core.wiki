@@ -3,8 +3,8 @@
 Nach knapp einem Jahr Entwicklungszeit, steht ab sofort die inzwischen dritte Veröffentlichung des Frogsystem 2 hier zum Download bereit.
 
 ## Download
-* a
-* b
+* Installations- und Updatepaket (mit Assistent) [761 KB]
+* Installations- und Updatepaket (ohne Assistent) [694 KB]
 
 ### Voraussetzungen:
 * PHP 4.3.0
