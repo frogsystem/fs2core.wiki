@@ -2,11 +2,13 @@ Drei Monate sind seit Alix3 vergangen und schon kommt Alix4 zu euch! Der Schwerp
 Viel Spaß damit!
 
 ## Download
-* a
-* b
-* c
+* Installationspaket (vom 01.01.09)
+* Updatepaket (vom 01.01.09)
+* Bug-Fix-Paket (zur Aktualisierung der vorherigen Version)
 
 ### Installation
+Die Änderungen des Bug-Fix-Paket sind in den hier verfügbaren Installations- und Updatepaketen enthalten.
+Zur Unterscheidung tragen diese die Erweiterung "_20090101" im Namen und beinhalten die Datei "update_20090101.txt".
 Bitte unbedingt die Installations- bzw. Updatehinweise beachten, und gefälligst auch im Wizard alle Texte durchlesen! ;)
 
 ### Voraussetzungen
@@ -51,6 +53,22 @@ Die vollständigen Lizenzinformationen des Frogsystem2.alix4 sind in den einzeln
 * Ein Fehler in der Mitgliederliste wurde behoben, der bei der Sortierung nach Artikeln auftrat
 * Die Sortier- und Filterfunktion der Bearbeiten-Liste von News/Artikeln funktioniert nun korrekt
 * E-Mails bei der Registrierung oder einer Passwortänderung über das Admin-CP werden nun auch tatsächlich gesendet
+
+Zur Installation der Bug-Fixes, einfach die Ordnerstruktur auf den Server laden.
+Evtl. modifizierte Dateien sind vorher zu sichern und anschließend anzupassen.
+
+**Bug Fix Paket**
+* Fehler: Die Kategorie beim Bearbeiten von Artikeln wurde falsch angezeigt
+* Feature: Nach dem Bearbeiten von Artikeln wird sofort wieder die Übersicht angezeigt
+* Fehler: Die Kategorie beim Bearbeiten von News wurde falsch angezeigt
+* Fehler: Nach dem Bearbeiten einer News hat der Anzeige-Filter nach der Kategorie der bearbeiteten News gefiltert
+* Fehler: Das Benutzer-Profil konnte nicht geändert werden
+* Fehler: Headlines wurden bei Eingabe von -1 fälschlicherweise um 1 Zeichen gekürzt
+* Fehler: Die Feeds waren nicht valide (d.h. funktionierten nicht)
+* Fehler: Downloads funktionierten nicht
+* Fehler: Eine PHP-Warnung bzgl. der Session-Verwaltung wurde ausgegeben
+* Fehler: 3 Rückgabe-Texte bzgl. der Änderung von Passwörtern wurden nicht ausgegeben
+
 
 ### Notwendige Template-Anpassungen
 Bei einem Update auf Alix4 müssen keine Templates angepasst werden!
