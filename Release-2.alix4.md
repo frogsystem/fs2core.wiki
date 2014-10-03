@@ -11,6 +11,8 @@ Die Änderungen des Bug-Fix-Paket sind in den hier verfügbaren Installations- u
 Zur Unterscheidung tragen diese die Erweiterung "_20090101" im Namen und beinhalten die Datei "update_20090101.txt".
 Bitte unbedingt die Installations- bzw. Updatehinweise beachten, und gefälligst auch im Wizard alle Texte durchlesen! ;)
 
+Zur Installation der Bug-Fixes, einfach die Ordnerstruktur auf den Server laden. Evtl. modifizierte Dateien sind vorher zu sichern und anschließend anzupassen.
+
 ### Voraussetzungen
 * PHP 4.3.0
 * MySQL Datenbank ab Version 3
@@ -53,9 +55,6 @@ Die vollständigen Lizenzinformationen des Frogsystem2.alix4 sind in den einzeln
 * Ein Fehler in der Mitgliederliste wurde behoben, der bei der Sortierung nach Artikeln auftrat
 * Die Sortier- und Filterfunktion der Bearbeiten-Liste von News/Artikeln funktioniert nun korrekt
 * E-Mails bei der Registrierung oder einer Passwortänderung über das Admin-CP werden nun auch tatsächlich gesendet
-
-Zur Installation der Bug-Fixes, einfach die Ordnerstruktur auf den Server laden.
-Evtl. modifizierte Dateien sind vorher zu sichern und anschließend anzupassen.
 
 **Bug Fix Paket**
 * Fehler: Die Kategorie beim Bearbeiten von Artikeln wurde falsch angezeigt
