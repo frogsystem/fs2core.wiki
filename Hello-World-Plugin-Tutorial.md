@@ -164,3 +164,170 @@ Wir legen uns also eine Datei mit dem Namen "hello_config.php" an und füllen si
                         </form>
         ';
     }
+siehe auch: Beispiel & Erklärung einer Konfigurationsseite im AdminCP
+
+### Zugriffsrechte & Links anlegen
+ Im AdminCP des Frogsystem 2 werden die Navigations-Menüs entsprechend der Zugriffsrechte eines eingeloggten Users gesetzt. Dazu muss jeder Seite ein entsprechendes Recht zugeordnet werden. Prinzipiell muss man für jede Seite ein Recht anlegen. Es kann nicht ein und dasselbe Recht für zwei Seiten genutzt werden. Es ist allerdings möglich Sub-Rechte zu definieren, die zusätzlich innerhalb einer Seite verwendet werden sollen.
+
+Schauen wir uns dazu einmal die Tabelle fs2_admin_cp an: 
+* page_id Der Name des Rechts, i.d.R. Dateiname ohne Endung
+* group_id ID der Linkgruppe, der die Seite zugeordnet ist
+* page_title Der rechte Teil des Seitentitels
+* page_link Link-Name, wie er im Menü erscheint
+* page_file Name einer im Ordner "[FS2]/admin/" liegenden Datei (bei Sub-Rechten page_link des übergeordneten Rechts)
+* page_pos Position innerhalb der Linkgruppe
+* page_int_sub_perm Setze "1" für ein Sub-Recht
+
+BILD
+
+Bis auf die Linkgruppe sollte alles klar sein. Linkgruppen fassen die einzelnen Links innerhalb des Menüs optisch zu einer Gruppe zusammen. Diese Gruppen werden in der Tabelle fs2_admin_groups festgelegt: 
+
+* group_id ID der Linkgruppe, wird in fs2_admin_cp verwendet
+* group_title Gruppenüberschrift
+* menu_id ID eines Bereichs des oberen Menüs
+* group_pos Position innerhalb eines Bereichs
+
+BILD
+
+ Auch diese Tabelle sollte größtenteils selbsterklärend sein. group_id nutzt einfach einen fortlaufenden Index. menu_id bezieht sich auf das obere Menü, das selbst in der Tabelle fs2_admin_cp durch die Startseiten erzeugt wird, welche "-1" als group_id nutzen (und somit als Bereich inkl. zugehöriger Startseite definiert werden).
+
+Addons sollten sich entweder in einen der bestehende Bereiche oder den Sonderbereich "AddOns" einbinden. Ein eigener Bereich muss bei der Überprüfung gesonderte Auflagen erfüllen.
+
+Da es sich bei unserem AddOn um Inhalt handelt, wollen wir es auch entsprechend in den content-Bereich eingliedern, wir erstellen also folgende Gruppe: 
+
+    INSERT INTO `fs2_admin_groups`
+        (`group_title`, `menu_id`, `group_pos`)
+    VALUES
+        ('Hello!', 'content', '99');
+
+Die 99 als Position innherhalb des Bereichs soll lediglich dafür sorgen, dass unser AddOn immer ganz unten angezeigt wird.
+
+Mit der soeben erzeugten Gruppe können wir jetzt auch unserer eigentliches Recht bzw. den Link anlegen. 
+
+    INSERT INTO `fs2_admin_cp`
+        (`page_id`, `group_id`, `page_title`, `page_link`, `page_file`, `page_pos`, `page_int_sub_perm`)
+    VALUES
+        ('hello_config', '27', 'Konfiguration', 'Konfiguration', 'hello_config.php', '1', '0');
+
+group_id variiert natürlich und muss später nur intern vom Installationsscript ermittelt werden. Einmal aus- und einloggen und wir finden unsere brandneue Konfigurationsseite im AdminCP. (Gilt nur für Admins, bei allen anderen Benutzern muss vorher natürlich noch über die Benutzerverwaltung das neue Recht gesetzt werden.) 
+
+### Ausgabe anpassen
+Zu guter Letzt bauen wir in unsere Ausgabeseite helloworld.php noch die Abfrage des Config-Wertes aus der Datenbank ein: 
+
+    //////////////////////
+    //// Config Array ////
+    //////////////////////
+    $index = mysql_query ( "
+        SELECT *
+        FROM `".$global_config_arr['pref']."hello_config`
+        WHERE `id` = '1'
+    ", $db );
+    $config_arr = mysql_fetch_assoc ( $index );
+     
+    $template = "Hello " . stripslashes ( $config_arr['hello_name'] ) . "!";
+
+siehe auch: Beispiel & Erklärung einer Frontend-Seite
+
+Da wir uns dazu entschieden haben das Programm "Hello!" zu nennen, sollten wir eigentlich die Datei auch in "hello.php" umbenennen.
+
+Da uns das aber zu viel Arbeit ist und da wir das Alias-System kennen lernen sollen, beleiben wir bei dem alten Namen und legen einen Alias an. Das geht ganz einfach unter System→Aliasse, die Maske ist selbsterklärend. 
+
+# Templates
+Nach dem wir schon den Inhalt der Begrüßung variabel gestaltet haben, wollen wir zum Schluss auch noch das Design über ein Template gestalten. Dazu müssen wir eine spezielle Template-Seite für das Admin-CP anlegen und abschließend die Ausgabe-Datei auf dieses neue Template zugreifen lassen. 
+
+### Template bearbeiten
+Die Template Bearbeitung findet im Admin-CP statt. Dazu wird ein normales PHP-Skript mit dem Namen hello_template.php angelegt, das aber intern auf eine besondere API zugreift. Wir speichern das Skript mit folgendem Inhalt: 
+
+    // Set $go-Value
+    if ( $go == "tpl_hello" ) {
+        $TEMPLATE_GO = "tpl_hello";
+    } else {
+        $TEMPLATE_GO = "hello_template";
+    }
+    $TEMPLATE_FILE = "hello.tpl";
+    $TEMPLATE_EDIT = array();
+     
+     
+    $TEMPLATE_EDIT[] = array (
+        name => "HELLO",
+        title => "Hello!-Design",
+        description => "Darstellung der Hello!-Begrüßungsseite",
+        rows => 20,
+        cols => 66,
+        help => array (
+            array ( tag => "hello_name", text => "Name der Person oder Sache, die begrüßt werden soll." ),
+        )
+    );
+     
+    // Intialise Editor
+    echo templatepage_init ( $TEMPLATE_EDIT, $TEMPLATE_GO, $TEMPLATE_FILE );
+
+siehe auch: Beispiel & Erklärung einer Template-Seite im AdminCP
+
+Die im Skript angegebene Template-Datei hello.tpl wird vom System beim ersten Speichern automatisch erzeugt.
+
+Die Einbindung der Seite funktioniert wie gehabt über das Rechte-System. Da wir wollen, dass die Template-Bearbeitung sowohl in der AddOn-Gruppe "Hello!", als auch unter Styles→Templates angezeigt wird, legen wir zwei Einträge an: 
+
+    INSERT INTO `fs2_admin_cp`
+        (`page_id`, `group_id`, `page_title`, `page_link`, `page_file`, `page_pos`, `page_int_sub_perm`)
+    VALUES
+        ('hello_template', '27', 'Template bearbeiten', 'Template', 'hello_template.php', '2', '0'),
+        ('tpl_hello', '22', '„Hello!“ bearbeiten', 'Hello!', 'hello_template.php', '99', '0')
+
+BILD
+
+> Diese doppelte Eintragung ist nur möglich, da durch die erste if-Abfrage im Skript beide Rechte überprüft werden! 
+
+### Template verwenden
+Beim ersten Bearbeiten erhalten wir den Hinweis, dass die Template-Datei wie gewünscht vom System erstellt wurde. 
+
+Für unsere Zwecke reicht es vorerst aus, wenn wir ein einfaches Template einfügen und speichern: 
+
+    <div align="center">Hello <b>{..hello_name..}</b>!</div>
+
+Das Ausgabe-Skript wird nun noch wie folgt angepasst: 
+
+    //////////////////////
+    //// Config Array ////
+    //////////////////////
+    $index = mysql_query ( "
+        SELECT *
+        FROM `".$global_config_arr['pref']."hello_config`
+        WHERE `id` = '1'
+    ", $db );
+    $config_arr = mysql_fetch_assoc ( $index );
+     
+    //////////////////////
+    //// Get Template ////
+    //////////////////////
+    $template = new template();
+    $template->setFile("hello.tpl");
+    $template->load("HELLO");
+    $template->tag("hello_name", stripslashes ( $config_arr['hello_name'] ) );
+    $template = $template->display();
+
+siehe auch: Beispiel & Erklärung einer Frontend-Seite
+
+Wenn wir uns jetzt die Ausgabe anschauen, können wir feststellen, dass unser AddOn endlich fertig ist: 
+
+BILD
+
+# Installation & Deinstallation
+Jedes AddOn muss ein eigenes Installations und Deinstallations-Skript mitbringen. Da für die aktuelle Version (Alix 5) keine allgemeine Form dieser Skritpe vorgesehen ist, sind wir beim Erstellen mehr oder weniger frei. Dennoch gibt es einige Hinweise die wir beachten müssen:
+
+**Allgemein**
+* AddOns sollten möglichst keine bestehenden Systeme (d.h. Dateien und Tabellen) verändern
+* Alles was eingefügt wurde, muss auch wieder entfernt werden können
+
+**Installation**
+* Installations-Skripte sollten keine Dateien verschieben
+* Dateien sollten bereits über die Ordnerstruktur eingefügt werden
+* Es sollte ein Original-Template im Ordner "[FS2]/styles/default" abgelegt werden
+* Installations-Skripte könnten erkennen ob evtl. vorhandene Dateninhalte aus einer vorherigen Installation des AddOns existieren und diese auf Wunsch übernehmen oder löschen
+
+**Deinstallation**
+* Prinzipiell müssen alle in die Datenbank eingefügten Daten entfernt werden
+* Es könnte aber eine Option angeboten werden, inhaltliche Daten zu behalten
+* Dateien sollten nur auf Nachfrage mit genauer Auflistung gelöscht werden
+
+siehe auch: Beispiel & Erklärung eines De- bzw. Installations-Skripts
