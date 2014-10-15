@@ -1,8 +1,8 @@
 Viel Zeit ist inzwischen seit dem letzten Release ins Land gegangen... Deswegen freuen wir uns umso mehr euch endlich die neue Version Alix5 präsentieren zu können! Die größten Änderungen in dieser Version, sind das neue dateibasierte Style-System und die globale Suchfunktion. Außerdem wird das Frogsystem 2 ab sofort mit dem neuen Standard-Style "Lightfrog" ausgeliefert.
 
 ## Download
-* Installationspaket [958 KB]
-* Updatepaket [839 KB]
+* [Installationspaket [958 KB]](http://dl.frogsystem.de/frogsystem2.alix5_install.zip)
+* [Updatepaket [839 KB]](http://dl.frogsystem.de/frogsystem2.alix5_update.zip)
 
 ### Installation
 Bitte die Installations- bzw. Updatehinweise beachten und den Anweisungen im Wizard folgen.
