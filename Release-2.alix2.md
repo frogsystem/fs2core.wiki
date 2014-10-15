@@ -1,7 +1,7 @@
 Ab sofort steht die zweite Veröffentlichung des Frogsystem 2 hier zum Download bereit. Mit dieser Version, heiße ich übrigens auch den Rückkehrer rockfest herzlichst im Team Willkommen.
 
 ## Download
-* Frogsystem 2.alix2 [601 KB]
+* [Frogsystem 2.alix2 [601 KB]](http://dl.frogsystem.de/alix2_install.zip)
 
 ### Installation
 Die Zip enthält auch Update Anweisungen! 
