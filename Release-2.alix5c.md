@@ -1,9 +1,9 @@
 Ein kleines Update, vor dem nächsten großen Release. Diese neue Version korrigiert ein paar Fehler und fügt einige kleinere, oft gewünschte Features hinzu.
 
 ## Download
-* Installationspaket [966 KB]
-* Update von 2.alix5 zu 2.alix5c [77 KB]
-* Update von 2.alix4 zu 2.alix5c [847 KB]
+* [Installationspaket [966 KB]](http://dl.frogsystem.de/frogsystem2.alix5c_install.zip)
+* [Update von 2.alix5 zu 2.alix5c [77 KB]](http://dl.frogsystem.de/fs2-from2.alix5-to-2.alix5c.zip)
+* [Update von 2.alix4 zu 2.alix5c [847 KB]](http://dl.frogsystem.de/fs2-from2.alix4-to-2.alix5c.zip)
 
 ### Installation
 Bitte die Installations- bzw. Updatehinweise beachten und den Anweisungen im Wizard folgen.
