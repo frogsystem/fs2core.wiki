@@ -35,7 +35,7 @@ Jetzt erstellen wir aber erstmal unser erstes Script. Also einfach mal im Data-O
     ?>
 Wenn wir die Datei jetzt über ?go=helloworld aufrufen, erhalten wir eine Ausgabe, die so ähnlich wie auf dem Bild aussehen sollte (roter Rahmen). Das führt uns zu einem ersten wichtigen Prinzip der FS2-Programmierung.
 
-![Simple Ausgabe](images/hello_echo.jpg)
+![Ungewollte Ausgabe](images/hello_echo.jpg)
 
 Um Inhalte an den vorgesehenen Stelle auszugeben, kann im Frogsystem 2 nicht einfach der PHP-Befehl echo verwendet werden. Am richtigen Platz ausgeben werden nur die Inhalte, die am Ende des Scripts in der Variable $template gespeichert sind.
 
@@ -44,6 +44,8 @@ Daher gibt es zwei Möglichkeiten um unseren Fehler zu korrigieren. Wir könnten
 > Für Seiten im Admin-CP gilt die Regkung mit $template nicht. Hier muss i.d.R. mit echo gearbeitet werden. (Dazu kommt später noch mehr.)
 
 Versuchen wir es also einmal mit diesem Code: `$template = "Hello World";`
+
+![Korrekte Ausgabe](images/hello_correct.jpg)
 
 Wenn wir uns jetzt die Seite anschauen, sieht das Ganze doch schon viel besser aus (oder sollte es zumindest). 
 
@@ -181,7 +183,7 @@ Schauen wir uns dazu einmal die Tabelle fs2_admin_cp an:
 * page_pos Position innerhalb der Linkgruppe
 * page_int_sub_perm Setze "1" für ein Sub-Recht
 
-BILD
+![Tabelle fs2_admin_cp](images/hello_table_admincp.jpg)
 
 Bis auf die Linkgruppe sollte alles klar sein. Linkgruppen fassen die einzelnen Links innerhalb des Menüs optisch zu einer Gruppe zusammen. Diese Gruppen werden in der Tabelle fs2_admin_groups festgelegt: 
 
@@ -190,7 +192,7 @@ Bis auf die Linkgruppe sollte alles klar sein. Linkgruppen fassen die einzelnen 
 * menu_id ID eines Bereichs des oberen Menüs
 * group_pos Position innerhalb eines Bereichs
 
-BILD
+![Tabelle fs2_admin_group](images/hello_table_admingroup.jpg)
 
  Auch diese Tabelle sollte größtenteils selbsterklärend sein. group_id nutzt einfach einen fortlaufenden Index. menu_id bezieht sich auf das obere Menü, das selbst in der Tabelle fs2_admin_cp durch die Startseiten erzeugt wird, welche "-1" als group_id nutzen (und somit als Bereich inkl. zugehöriger Startseite definiert werden).
 
@@ -214,6 +216,8 @@ Mit der soeben erzeugten Gruppe können wir jetzt auch unserer eigentliches Rech
 
 group_id variiert natürlich und muss später nur intern vom Installationsscript ermittelt werden. Einmal aus- und einloggen und wir finden unsere brandneue Konfigurationsseite im AdminCP. (Gilt nur für Admins, bei allen anderen Benutzern muss vorher natürlich noch über die Benutzerverwaltung das neue Recht gesetzt werden.) 
 
+![Hello! Konfigurationsseite](images/hello_admin_config.jpg)
+
 ### Ausgabe anpassen
 Zu guter Letzt bauen wir in unsere Ausgabeseite helloworld.php noch die Abfrage des Config-Wertes aus der Datenbank ein: 
 
@@ -231,9 +235,13 @@ Zu guter Letzt bauen wir in unsere Ausgabeseite helloworld.php noch die Abfrage 
 
 siehe auch: Beispiel & Erklärung einer Frontend-Seite
 
+![Ausgabe mit Wert aus Datenbank](images/hello_db.jpg)
+
 Da wir uns dazu entschieden haben das Programm "Hello!" zu nennen, sollten wir eigentlich die Datei auch in "hello.php" umbenennen.
 
 Da uns das aber zu viel Arbeit ist und da wir das Alias-System kennen lernen sollen, beleiben wir bei dem alten Namen und legen einen Alias an. Das geht ganz einfach unter System→Aliasse, die Maske ist selbsterklärend. 
+
+![Alias hinzufügen](images/hello_admin_aliasse.jpg)
 
 # Templates
 Nach dem wir schon den Inhalt der Begrüßung variabel gestaltet haben, wollen wir zum Schluss auch noch das Design über ein Template gestalten. Dazu müssen wir eine spezielle Template-Seite für das Admin-CP anlegen und abschließend die Ausgabe-Datei auf dieses neue Template zugreifen lassen. 
@@ -277,12 +285,14 @@ Die Einbindung der Seite funktioniert wie gehabt über das Rechte-System. Da wir
         ('hello_template', '27', 'Template bearbeiten', 'Template', 'hello_template.php', '2', '0'),
         ('tpl_hello', '22', '„Hello!“ bearbeiten', 'Hello!', 'hello_template.php', '99', '0')
 
-BILD
+![Eintrag in zwei Menü-Gruppen](images/hello_template_navi.jpg)
 
 > Diese doppelte Eintragung ist nur möglich, da durch die erste if-Abfrage im Skript beide Rechte überprüft werden! 
 
 ### Template verwenden
 Beim ersten Bearbeiten erhalten wir den Hinweis, dass die Template-Datei wie gewünscht vom System erstellt wurde. 
+
+![Fehlende Template-Datei wird neu erstellt](images/hello_tpl_file_created.jpg)
 
 Für unsere Zwecke reicht es vorerst aus, wenn wir ein einfaches Template einfügen und speichern: 
 
@@ -313,7 +323,7 @@ siehe auch: Beispiel & Erklärung einer Frontend-Seite
 
 Wenn wir uns jetzt die Ausgabe anschauen, können wir feststellen, dass unser AddOn endlich fertig ist: 
 
-BILD
+![Ausgabe einer Frontend-Seite in Abhängigkeit von einem Template](images/hello_frontend_tpl_output.jpg)
 
 # Installation & Deinstallation
 Jedes AddOn muss ein eigenes Installations und Deinstallations-Skript mitbringen. Da für die aktuelle Version (Alix 5) keine allgemeine Form dieser Skritpe vorgesehen ist, sind wir beim Erstellen mehr oder weniger frei. Dennoch gibt es einige Hinweise die wir beachten müssen:
