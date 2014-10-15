@@ -8,6 +8,7 @@ MD5: 0001aefe792e02230202bf20025973e4
 MD5: be069ae171e2aa9418d81a6140aa5a9a
 * [Bug-Fix-Paket (für die vorherige, fehlerhafte Veröffentlichung) [29 KB]](http://dl.frogsystem.de/frogsystem2.alix4_bugfix_20090101.zip)  
 MD5: 89c96eaafaac4afef7989b953df81200
+
 ### Installation
 Die Änderungen des Bug-Fix-Paket sind in den hier verfügbaren Installations- und Updatepaketen enthalten.
 Zur Unterscheidung tragen diese die Erweiterung "_20090101" im Namen und beinhalten die Datei "update_20090101.txt".
