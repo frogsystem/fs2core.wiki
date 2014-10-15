@@ -2,9 +2,9 @@ Drei Monate sind seit Alix3 vergangen und schon kommt Alix4 zu euch! Der Schwerp
 Viel Spaß damit!
 
 ## Download
-* Installationspaket (vom 01.01.09) [605 KB]
-* Updatepaket (vom 01.01.09) [436 KB]
-* Bug-Fix-Paket (für die vorherige, fehlerhafte Veröffentlichung) [29 KB]
+* [Installationspaket (vom 01.01.09) [605 KB]](http://dl.frogsystem.de/frogsystem2.alix4_install_20090101.zip)
+* [Updatepaket (vom 01.01.09) [436 KB]](http://dl.frogsystem.de/frogsystem2.alix4_update_20090101.zip)
+* [Bug-Fix-Paket (für die vorherige, fehlerhafte Veröffentlichung) [29 KB]](http://dl.frogsystem.de/frogsystem2.alix4_bugfix_20090101.zip)
 
 ### Installation
 Die Änderungen des Bug-Fix-Paket sind in den hier verfügbaren Installations- und Updatepaketen enthalten.
