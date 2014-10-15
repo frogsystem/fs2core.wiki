@@ -4,7 +4,7 @@ Nach knapp einem Jahr Entwicklungszeit, steht ab sofort die inzwischen dritte Ve
 
 ## Download
 * [Installations- und Updatepaket (mit Assistent) [761 KB]](http://dl.frogsystem.de/frogsystem2_alix3_wizard.zip)
-* Installations- und Updatepaket (ohne Assistent) [694 KB]
+* [Installations- und Updatepaket (ohne Assistent) [694 KB]](http://dl.frogsystem.de/frogsystem2_alix3_withoutwizard.zip)
 
 ### Voraussetzungen:
 * PHP 4.3.0
