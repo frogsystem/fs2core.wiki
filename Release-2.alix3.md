@@ -3,7 +3,8 @@
 Nach knapp einem Jahr Entwicklungszeit, steht ab sofort die inzwischen dritte Veröffentlichung des Frogsystem 2 hier zum Download bereit.
 
 ## Download
-* [Installations- und Updatepaket (mit Assistent) [761 KB]](http://dl.frogsystem.de/frogsystem2_alix3_wizard.zip) MD5: 074c6b46d54b19d6f69b113a0ab13beb
+* [Installations- und Updatepaket (mit Assistent) [761 KB]](http://dl.frogsystem.de/frogsystem2_alix3_wizard.zip)  
+MD5: 074c6b46d54b19d6f69b113a0ab13beb
 * [Installations- und Updatepaket (ohne Assistent) [694 KB]](http://dl.frogsystem.de/frogsystem2_alix3_withoutwizard.zip) MD5: 953fdde9c98b7e5346ddd0591f338350 
 
 
