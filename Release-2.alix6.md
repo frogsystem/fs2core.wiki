@@ -3,8 +3,8 @@ Mit dem Frogsystem 2.alix6 wurden einige weitreichende Änderungen im Hintergrun
 Die sichtbarsten Änderungen sind jedoch die neue Kommentarliste mit Spam-Erkennung, die Unterstützung für SEO-URLs, ein neuer Style im AdminCP und natürlich das neue Installations-Tool. 
 
 ## Download
-* [Installationspaket [1.317 KB]](http://dl.frogsystem.de/frogsystem2.alix6.zip)  
-MD5: 54336110f4e19790eaba87ec6d14fe47
+* [Frogsystem 2.alix6 [1.317 KB]](http://dl.frogsystem.de/frogsystem2.alix6.zip)  
+MD5: 54336110f4e19790eaba87ec6d14fe47 
 SHA1: 0a076b4efcb7fabf10c2c0ab8fe5f49aa4fe18d9
 
 ### Installation
