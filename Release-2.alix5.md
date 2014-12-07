@@ -16,7 +16,7 @@ Bitte die Installations- bzw. Updatehinweise beachten und den Anweisungen im Wiz
 ### Lizenz
 Beide Versionen des Frogsystem 2.alix5 werden unter der Creative Commons Lizenz "Namensnennung-Weitergabe unter gleichen Bedingungen 3.0 Deutschland" veröffentlicht.
 * Zusammenfassung der Lizenzbedingung in allgemein verständlicher Sprache: http://creativecommons.org/licenses/by-sa/3.0/de/
-* vollständiger Lizenztext: http://creativecommons.org/licenses/by-sa/2.0/de/legalcode
+* vollständiger Lizenztext: http://creativecommons.org/licenses/by-sa/3.0/de/legalcode
 Die vollständigen Lizenzinformationen des Frogsystem2.alix5 sind in den einzelnen Paketen enthalten.
 
 ## Changelog
