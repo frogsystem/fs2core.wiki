@@ -25,10 +25,13 @@ Der vollständige und gültige Lizenzvertrag zur Nutzung der Software befindet s
 der Software an Dritte, gilt der Lizenzvertrag als gelesen, verstanden und angenommen. 
 
 ## Changelog
-**Features**
-
-
 **Bug-Fixes**
-
-
-**Sicherheit**
+* Improved Social Meta Tags Applet
+* Fixed Bug with SEO URL redirects (possible infinite loop)
+* New namespace compatible autoloader
+* Fix for broken Downloads
+* Fix for StringCutter edge cases
+* Updated YouTube embed code
+* Fixed bug with Content Image file endings
+* Fix for Hash URLs
+* Some fixes for the request new password feature
