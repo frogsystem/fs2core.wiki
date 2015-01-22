@@ -8,7 +8,7 @@ Wird eine JS-Datei mit //go_// am Anfang des Dateinamens gespeichert, so wird da
   * Spezielle Javscripts für bestimmte Unterseiten
   * Weniger überladene Hauptseite
 
-## _library.js(ab 2.alix7) 
+## _library.js (ab 2.alix7) 
 Eine Javascript-Datei mit einem Unterstrich (_) zu Beginn des Dateinamens wird als Bibliothek angesehen und kann nicht mehr über die Weboberfläche bearbeitet werden. Ansonsten wird die Datei ganz normal behandelt (bspw. automatisch eingebunden).
 
 **Warum?**
