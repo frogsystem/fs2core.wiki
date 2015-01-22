@@ -40,6 +40,7 @@ der Software an Dritte, gilt der Lizenzvertrag als gelesen, verstanden und angen
 
 **Bug-Fixes**
 * Einige Sprachtexte wurden ergänzt und korrigiert
+* jQuery aktualisiert 
 
 **Sicherheit**
 ** Config-Dateien (mit sensiblen Zugangsdaten) können jetzt an einem sicheren Ort auf dem Webserver gespeichert werden
