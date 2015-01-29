@@ -43,4 +43,4 @@ der Software an Dritte, gilt der Lizenzvertrag als gelesen, verstanden und angen
 * jQuery aktualisiert 
 
 **Sicherheit**
-** Config-Dateien (mit sensiblen Zugangsdaten) können jetzt an einem sicheren Ort auf dem Webserver gespeichert werden
+* Config-Dateien (mit sensiblen Zugangsdaten) können jetzt an einem sicheren Ort auf dem Webserver gespeichert werden
