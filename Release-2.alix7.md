@@ -1,9 +1,9 @@
 Das Frogsystem 2.alix7 macht das FS2 Multiclient fähig. Das Update enthält daher vor allem größere Umstrukturierungen unter der Haube, aber auch einige kleinere neue Features.
 
 ## Download
-* [Frogsystem 2.alix7 [1.??? KB]]
-MD5: 
-SHA1: 
+* [Frogsystem 2.alix7 [1.214 KB]](https://github.com/mrgrain/Frogsystem-2/releases/download/v2.0.0-alix7/frogsystem2.alix7.zip)
+MD5: bd7bf2ddc5f6c96399605cbfa50d7144
+SHA1: 3eff0f1873feca211fafafd971e329260b5c8123
 
 ### Installation und Update von v2.alix6(b)
 Einfach den Ordner /fs2installer aus dem Archiv auf deinen Webspace hochladen und die entsprechende URL aufrufen. Eine ausführlichere Anleitung, auch für die halbautomatische Installation, findest du in der Datei readme.txt
