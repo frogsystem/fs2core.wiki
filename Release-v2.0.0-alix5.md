@@ -1,3 +1,5 @@
+#Frogsystem 2.0.0-alix5
+
 Viel Zeit ist inzwischen seit dem letzten Release ins Land gegangen... Deswegen freuen wir uns umso mehr euch endlich die neue Version Alix5 präsentieren zu können! Die größten Änderungen in dieser Version, sind das neue dateibasierte Style-System und die globale Suchfunktion. Außerdem wird das Frogsystem 2 ab sofort mit dem neuen Standard-Style "Lightfrog" ausgeliefert.
 
 ### Installation

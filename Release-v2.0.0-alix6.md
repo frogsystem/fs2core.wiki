@@ -1,3 +1,5 @@
+#Frogsystem 2.0.0-alix6
+
 Mit dem Frogsystem 2.alix6 wurden einige weitreichende Änderungen im Hintergrund durchgeführt, die das System für die Zukunft besser aufstellen.
 
 Die sichtbarsten Änderungen sind jedoch die neue Kommentarliste mit Spam-Erkennung, die Unterstützung für SEO-URLs, ein neuer Style im AdminCP und natürlich das neue Installations-Tool. 
