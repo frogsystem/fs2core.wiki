@@ -1,10 +1,5 @@
 Das Frogsystem 2.alix6b ist ein kleines Bug Fix-Release für die vorherige Version.
 
-## Download
-* [Frogsystem 2.alix6b [1.357 KB]](http://dl.frogsystem.de/frogsystem2.alix6b.zip)  
-MD5: fdb0f39ec08d4f52cb8d020691d0eaa0  
-SHA1: 86638eacb0f4d7cd48f1ebfd5772e49eb26157e0
-
 ### Installation und Update von v2.alix6
 Einfach den Ordner /fs2installer aus dem Archiv auf deinen Webspace hochladen und die entsprechende URL aufrufen. Eine ausführlichere Anleitung, auch für die halbautomatische Installation, findest du in der Datei readme.txt
 
