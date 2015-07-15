@@ -1,1 +1,5 @@
-[[Home]]
+* [[Home]]
+* [[applets]]
+* [[Beispiel & Erklärung einer Template-Seite im AdminCP]]
+[[date-function]]
+[[filesystem-permissions]]
